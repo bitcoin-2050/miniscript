@@ -1,0 +1,47 @@
+# Dependency policy: permissive licenses only, crates.io only, known vulnerabilities refused.
+# The language alone has no dependency: what is here is for the keys, the descriptors and the tests.
+
+[graph]
+all-features = true
+
+[advisories]
+# Every RustSec advisory fails the check unless it is listed here with a reason.
+ignore = []
+yanked = "deny"
+
+[licenses]
+include-dev = true
+# An allowed license that no crate uses is an error, so that the list only grows on purpose.
+unused-allowed-license = "deny"
+unused-license-exception = "deny"
+allow = [
+    "Apache-2.0",
+    # Only the tests: zmij, which serde_json writes numbers with.
+    "MIT",
+    # libsecp256k1 for Rust.
+    "CC0-1.0",
+]
+confidence-threshold = 0.93
+exceptions = [
+    # The option `bitcoin`, off unless it is asked for: the MIT text, and nobody may say that the author stands behind what is made with it.
+    { crate = "hex_lit", allow = ["MITNFA"] },
+    # Only the tests: the tables of characters that the macros of serde read Rust with.
+    { crate = "unicode-ident", allow = ["Unicode-3.0"] },
+]
+
+[bans]
+# The shipped graph (dev-dependencies aside, cargo-deny's default) has no duplicate version.
+multiple-versions = "deny"
+skip = [
+    # The option `bitcoin`, off unless it is asked for, brings the crate of that name, which has a version of the curve of its own.
+    { crate = "secp256k1@0.29.100" },
+    # The C library under that version, for the same option.
+    { crate = "secp256k1-sys@0.10.1" },
+]
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

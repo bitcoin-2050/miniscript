@@ -1,0 +1,12 @@
+# Tests may unwrap: a failing unwrap in a test IS the test failure, with its location.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+# Short names that say nothing are refused.
+min-ident-chars-threshold = 2
+# `pk`, `sh` and `tr` are words of the language, and `at(5)` reads as what it is.
+allowed-idents-below-min-chars = ["i", "pk", "sh", "tr", "at"]
+too-many-lines-threshold = 60
+cognitive-complexity-threshold = 15
+too-many-arguments-threshold = 5

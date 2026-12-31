@@ -1,0 +1,59 @@
+[package]
+name = "bitcoin2050-miniscript-comparison"
+version = "0.0.0"
+description = "bitcoin2050-miniscript beside the crate that most programs use: the same answers, and what each takes."
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+default-run = "bitcoin2050-miniscript-comparison"
+
+[dependencies]
+bitcoin2050-miniscript = { path = ".." }
+# The transactions and the PSBTs that both are given.
+bitcoin2050-primitives = "1.0.0"
+# The crate ours is compared with, and the keys and signatures that both are given.
+miniscript = { version = "=13.2.0", features = ["compiler"] }
+# Counts what is allocated, for the program `memory`.
+dhat = "0.3"
+# Where the source of the other crate is, for the program `parity`, and how it is read.
+serde_json = "1.0"
+syn = { version = "3.0", features = ["full"] }
+quote = "1.0"
+
+# A workspace of its own: nobody needs the other crate to use or test this one.
+[workspace]
+members = ["."]
+
+# The lints of the crate, copied: this workspace cannot inherit them.
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unused_must_use = "deny"
+unused_qualifications = "warn"
+unreachable_pub = "warn"
+# What the tests share with those of the crate asks for its options.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("psbt"))'] }
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+# Errors are never swallowed, and external data never panics the process.
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+let_underscore_must_use = "deny"
+indexing_slicing = "warn"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+min_ident_chars = "warn"
+# A new variant shows every match that must decide what to do with it.
+wildcard_enum_match_arm = "warn"
+too_many_lines = "warn"
+cognitive_complexity = "warn"
+nonminimal_bool = "warn"
+allow_attributes_without_reason = "warn"
+shadow_unrelated = "warn"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1

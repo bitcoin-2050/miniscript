@@ -1,0 +1,128 @@
+[package]
+name = "bitcoin2050-miniscript"
+version = "1.0.0"
+description = "Reads, checks, compiles and satisfies miniscript, the spending conditions of a Bitcoin output, whoever wrote them."
+authors = ["Mounir R'Quiba"]
+edition = "2024"
+rust-version = "1.89"
+license = "Apache-2.0"
+homepage = "https://bitcoin2050.org"
+repository = "https://github.com/bitcoin-2050/miniscript"
+readme = "README.md"
+keywords = ["bitcoin", "miniscript", "script", "descriptor", "taproot"]
+categories = ["cryptography::cryptocurrencies", "parser-implementations", "no-std"]
+include = [
+    "/src/**",
+    # What the tests inside the source read.
+    "/tests/data/lock_times_of_payments.json",
+    "/tests/data/taproot_depths.json",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/LICENSE",
+    "/NOTICE",
+]
+
+[features]
+default = ["std", "policy", "descriptors", "psbt"]
+# Without it, `alloc` is enough.
+std = ["bitcoin?/std", "bitcoin2050-primitives?/std", "secp256k1?/std"]
+# The language of the spending policies, and what turns one into an expression.
+policy = []
+# Keys, paths, addresses and output descriptors.
+descriptors = ["dep:bitcoin2050-primitives", "dep:hmac", "dep:secp256k1", "dep:sha2", "dep:zeroize"]
+# Partially signed transactions, the plan of a spending, and what a spending that was made says.
+psbt = ["descriptors"]
+# Every type that has a text is stored as that text.
+serde = ["dep:serde"]
+# New keys from the randomness of the system.
+rand = ["descriptors", "dep:getrandom"]
+# For a program that has the types of the `bitcoin` crate already: they become those of this one, and come back.
+bitcoin = ["dep:bitcoin", "descriptors"]
+
+[dependencies]
+bitcoin = { version = "0.32", default-features = false, optional = true }
+# Addresses, hashes and transactions.
+bitcoin2050-primitives = { version = "1.0.0", default-features = false, optional = true }
+# The keys, their derivation (BIP32) and the memory that they leave.
+getrandom = { version = "0.4", optional = true }
+hmac = { version = "=0.13.0", default-features = false, optional = true }
+secp256k1 = { version = "=0.33.1", default-features = false, features = ["alloc"], optional = true }
+serde = { version = "1", default-features = false, features = ["alloc"], optional = true }
+sha2 = { version = "=0.11.3", default-features = false, optional = true }
+zeroize = { version = "1.9", default-features = false, features = ["alloc"], optional = true }
+
+[dev-dependencies]
+# The known expressions, their scripts and their sizes.
+serde_json = "1"
+# What is stored, and read back.
+serde = { version = "1", features = ["derive"] }
+
+[[example]]
+name = "parse"
+required-features = ["descriptors", "psbt"]
+
+[[example]]
+name = "xpub_descriptors"
+required-features = ["descriptors"]
+
+[[example]]
+name = "psbt_sign_finalize"
+required-features = ["psbt"]
+
+[[example]]
+name = "sign_multisig"
+required-features = ["psbt"]
+
+[[example]]
+name = "verify_tx"
+required-features = ["psbt"]
+
+[[example]]
+name = "htlc"
+required-features = ["policy", "descriptors"]
+
+[[example]]
+name = "taproot"
+required-features = ["policy", "descriptors"]
+
+[[example]]
+name = "taptree_of_horror"
+required-features = ["policy", "psbt"]
+
+[[example]]
+name = "big"
+required-features = ["policy", "psbt"]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unused_must_use = "deny"
+unused_qualifications = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+# Errors are never swallowed, and external data never panics the process.
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+let_underscore_must_use = "deny"
+indexing_slicing = "warn"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+min_ident_chars = "warn"
+# A new variant shows every match that must decide what to do with it.
+wildcard_enum_match_arm = "warn"
+too_many_lines = "warn"
+cognitive_complexity = "warn"
+nonminimal_bool = "warn"
+allow_attributes_without_reason = "warn"
+shadow_unrelated = "warn"
+
+[profile.bench]
+lto = "fat"
+codegen-units = 1
+
+[workspace]
+members = ["."]

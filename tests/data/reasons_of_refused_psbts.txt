@@ -1,0 +1,64 @@
+# Why each PSBT of `invalid` in known_psbts.json is refused, in the same order.
+Invalid PSBT magic bytes
+Outputs provided does not match the number of outputs in transaction.
+Unsigned tx does not have empty scriptSigs and scriptWitnesses.
+No unsigned transaction was provided
+Duplicate Key, input key "00" already provided
+Size of key was not 1 for the type Global Unsigned TX
+Size of key was not 1 for the type Input Witness UTXO
+Size of key was not the expected size for the type partial signature pubkey
+Size of key was not 1 for the type Input redeemScript
+Size of key was not 1 for the type Input witnessScript
+Size of key was not the expected size for the type BIP32 keypath
+Size of key was not 1 for the type Input Non-witness UTXO
+Size of key was not 1 for the type Input Final scriptSig
+Size of key was not 1 for the type Input Final scriptWitness
+Size of key was not the expected size for the type BIP32 keypath
+Size of key was not 1 for the type Input Sighash Type
+Size of key was not 1 for the type Output redeemScript
+byte 257: input ends early, 43 bytes needed, 7 available
+invalid base64
+There is no PSBT version 1
+Duplicate Key, output key "01" already provided
+Duplicate Key, output key "00" already provided
+Duplicate Key, input key "01" already provided
+Duplicate Key, input key "03" already provided
+Duplicate Key, input key "04" already provided
+Duplicate Key, input key "05" already provided
+Duplicate Key, input key "07" already provided
+Duplicate Key, input key "08" already provided
+Size of value was not the stated size
+Input Taproot key path signature is shorter than 64 bytes
+Input Taproot key path signature is longer than 65 bytes
+Size of key was not 33 for the type Input Taproot BIP32 Keypath
+Size of value was not the stated size
+Size of key was not 33 for the type Output Taproot BIP32 Keypath
+Size of key was not 65 for the type Input Taproot Script Path Signature
+Input Taproot script path signature is longer than 65 bytes
+byte 274: input ends early, 169 bytes needed, 8 available
+Input Taproot leaf script key's control block size is not valid
+Input Taproot leaf script key's control block size is not valid
+Non-witness UTXO does not match outpoint hash
+Input specifies output index that does not exist
+Input Taproot leaf script key's control block size is not valid
+PSBT_GLOBAL_TX_VERSION is required in PSBTv2
+PSBT_GLOBAL_TX_VERSION is not allowed in PSBTv0
+invalid base64
+PSBT_GLOBAL_INPUT_COUNT is not allowed in PSBTv0
+PSBT_GLOBAL_OUTPUT_COUNT is not allowed in PSBTv0
+PSBT_GLOBAL_TX_MODIFIABLE is not allowed in PSBTv0
+Previous txid is not allowed in PSBTv0
+Previous output's index is not allowed in PSBTv0
+Sequence is not allowed in PSBTv0
+Required time based locktime is not allowed in PSBTv0
+Required height based locktime is not allowed in PSBTv0
+Output amount is not allowed in PSBTv0
+Output script is not allowed in PSBTv0
+PSBT_GLOBAL_INPUT_COUNT is required in PSBTv2
+PSBT_GLOBAL_OUTPUT_COUNT is required in PSBTv2
+Previous TXID is required in PSBTv2
+Previous output's index is required in PSBTv2
+Output amount is required in PSBTv2
+Output script is required in PSBTv2
+Required time based locktime is invalid (less than 500000000)
+Required height based locktime is invalid (greater than or equal to 500000000)

@@ -1,0 +1,136 @@
+# Small expressions, and the type of each of their parts, a part before those below it: computed from the rules of BIP379 by another
+# program, the letters g to k and x of nodes included. An expression whose parts do not fit together has none.
+# where	expression	types
+witness	0	Bzduesmxk
+witness	1	Bzufmxk
+witness	0	Bzduesmxk
+witness	1	Bzufmxk
+witness	jndv:0	Bondusmxk Bonduesmxk Bondesmxk Vzfsmxk Bzduesmxk
+witness	jndv:0	Bondusmxk Bonduesmxk Bondesmxk Vzfsmxk Bzduesmxk
+witness	older(9)	Bzfmxhk
+witness	after(9)	Bzfmxjk
+witness	older(9)	Bzfmxhk
+witness	after(9)	Bzfmxjk
+witness	or_d(0,n:0)	Bzduesmxk Bzduesmxk Bzduesmxk Bzduesmxk
+witness	multi(1,C,D)	Bnduesmk
+witness	multi(1,C,D)	Bnduesmk
+witness	n:or_d(0,n:0)	Bzduesmxk Bzduesmxk Bzduesmxk Bzduesmxk Bzduesmxk
+witness	older(4194313)	Bzfmxgk
+witness	older(4194313)	Bzfmxgk
+witness	or_d(jndv:0,1)	Boufxk Bondusmxk Bonduesmxk Bondesmxk Vzfsmxk Bzduesmxk Bzufmxk
+witness	after(500000009)	Bzfmxik
+witness	after(500000009)	Bzfmxik
+witness	n:or_d(jndv:0,1)	Boufxk Boufxk Bondusmxk Bonduesmxk Bondesmxk Vzfsmxk Bzduesmxk Bzufmxk
+witness	and_b(njdv:0,a:0)	Bndusmxk Bondusmxk Bondsmxk Bondesmxk Vzfsmxk Bzduesmxk Wduesmxk Bzduesmxk
+witness	j:and_b(njdv:0,a:0)	Bndusmxk Bndusmxk Bondusmxk Bondsmxk Bondesmxk Vzfsmxk Bzduesmxk Wduesmxk Bzduesmxk
+witness	andor(n:0,dv:1,dv:0)	Bodesmxk Bzduesmxk Bzduesmxk Bondemxk Vzfmxk Bzufmxk Bondesmxk Vzfsmxk Bzduesmxk
+witness	or_b(dv:1,ac:pk_k(A))	Bduemxk Bondemxk Vzfmxk Bzufmxk Wduesmxk Bonduesmk Konduesmxk
+witness	thresh(2,nndv:0,an:0)	Bduesmk Bonduesmxk Bonduesmxk Bondesmxk Vzfsmxk Bzduesmxk Wduesmxk Bzduesmxk Bzduesmxk
+witness	or_i(c:pk_k(A),njdv:0)	Bdusmxk Bonduesmk Konduesmxk Bondusmxk Bondsmxk Bondesmxk Vzfsmxk Bzduesmxk
+witness	or_b(jdv:older(9),sdv:0)	Bduxhk Bondmxhk Bondemxhk Vzfmxhk Bzfmxhk Wdesmxk Bondesmxk Vzfsmxk Bzduesmxk
+witness	and_v(v:0,or_b(n:0,a:0))	Bufsmxk Vzfsmxk Bzduesmxk Bduesmxk Bzduesmxk Bzduesmxk Wduesmxk Bzduesmxk
+witness	n:or_i(c:pk_k(A),njdv:0)	Bdusmxk Bdusmxk Bonduesmk Konduesmxk Bondusmxk Bondsmxk Bondesmxk Vzfsmxk Bzduesmxk
+witness	and_b(ndv:0,sdv:after(9))	Bndusmxjk Bonduesmxk Bondesmxk Vzfsmxk Bzduesmxk Wdemxjk Bondemxjk Vzfmxjk Bzfmxjk
+witness	or_b(nn:0,ajj:multi(1,C,D))	Bdusxk Bzduesmxk Bzduesmxk Bzduesmxk Wdusmxk Bndusmxk Bndusmxk Bnduesmk
+witness	or_i(or_b(n:0,a:0),n:older(9))	Bduemxhk Bduesmxk Bzduesmxk Bzduesmxk Wduesmxk Bzduesmxk Bzufmxhk Bzfmxhk
+witness	andor(c:pk_h(B),1,multi(1,C,D))	Bduesmxk Bnduesmk Knduesmxk Bzufmxk Bnduesmk
+witness	and_b(n:multi(1,C,D),sc:pk_k(A))	Bnduesmxk Bnduesmxk Bnduesmk Wduesmk Bonduesmk Konduesmxk
+witness	j:and_v(vjjdv:older(9),after(9))	Bondemxhjk Bonfmxhjk Vonfmxhk Bondmxhk Bondmxhk Bondemxhk Vzfmxhk Bzfmxhk Bzfmxjk
+witness	thresh(1,c:pk_h(B),sndv:older(9))	Bdumhk Bnduesmk Knduesmxk Wduemxhk Bonduemxhk Bondemxhk Vzfmxhk Bzfmxhk
+witness	thresh(1,ndvn:older(4194313),a:0)	Bdumgk Bonduemxgk Bondemxgk Vzfmxgk Bzufmxgk Bzfmxgk Wduesmxk Bzduesmxk
+witness	and_b(or_d(c:pk_k(A),0),sc:pk_k(A))	Bduesmxk Boduesmxk Bonduesmk Konduesmxk Bzduesmxk Wduesmk Bonduesmk Konduesmxk
+witness	jd:and_v(vn:older(4194313),v:after(9))	Bondmxgjk Bondemxgjk Vzfmxgjk Vzfmxgk Bzufmxgk Bzfmxgk Vzfmxjk Bzfmxjk
+witness	and_b(n:after(9),sn:or_d(c:pk_k(A),0))	Busmxjk Bzufmxjk Bzfmxjk Wduesmxk Boduesmxk Boduesmxk Bonduesmk Konduesmxk Bzduesmxk
+witness	d:and_v(vnnn:older(4194313),v:older(9))	Bondemxgh Vzfmxgh Vzfmxgk Bzufmxgk Bzufmxgk Bzufmxgk Bzfmxgk Vzfmxhk Bzfmxhk
+witness	or_i(and_v(v:after(500000009),after(9)),n:0)	Bodemxij Bzfmxij Vzfmxik Bzfmxik Bzfmxjk Bzduesmxk Bzduesmxk
+witness	or_i(dv:0,and_v(v:after(500000009),after(9)))	Bdemxij Bondesmxk Vzfsmxk Bzduesmxk Bzfmxij Vzfmxik Bzfmxik Bzfmxjk
+witness	and_v(or_i(v:older(9),vn:after(9)),c:pk_k(A))	Bushjk Vofxhjk Vzfmxhk Bzfmxhk Vzfmxjk Bzufmxjk Bzfmxjk Bonduesmk Konduesmxk
+witness	thresh(1,n:0,a:or_d(j:multi(1,C,D),c:pk_h(B)))	Bduesk Bzduesmxk Bzduesmxk Wduesxk Bduesxk Bndusmxk Bnduesmk Bnduesmk Knduesmxk
+witness	hash160(2020202020202020202020202020202020202020)	Bondumk
+witness	hash160(2020202020202020202020202020202020202020)	Bondumk
+witness	ripemd160(2020202020202020202020202020202020202020)	Bondumk
+witness	or_d(c:pk_k(A),n:and_v(v:after(500000009),after(9)))	Boufmxij Bonduesmk Konduesmxk Bzufmxij Bzfmxij Vzfmxik Bzfmxik Bzfmxjk
+witness	and_b(older(9),an:and_v(v:after(500000009),after(9)))	Bufmxhij Bzfmxhk Wufmxij Bzufmxij Bzfmxij Vzfmxik Bzfmxik Bzfmxjk
+witness	n:or_d(c:pk_k(A),n:and_v(v:after(500000009),after(9)))	Boufmxij Boufmxij Bonduesmk Konduesmxk Bzufmxij Bzfmxij Vzfmxik Bzfmxik Bzfmxjk
+witness	n:and_b(older(9),an:and_v(v:after(500000009),after(9)))	Bufmxhij Bufmxhij Bzfmxhk Wufmxij Bzufmxij Bzfmxij Vzfmxik Bzfmxik Bzfmxjk
+witness	c:and_v(v:andor(multi(1,C,D),after(500000009),1),pk_h(B))	Busmik Kusmxik Vfmxik Bfmxik Bnduesmk Bzfmxik Bzufmxk Knduesmxk
+witness	c:and_v(v:andor(multi(1,C,D),after(500000009),1),pk_h(B))	Busmik Kusmxik Vfmxik Bfmxik Bnduesmk Bzfmxik Bzufmxk Knduesmxk
+witness	or_d(c:pk_h(B),or_i(after(500000009),nn:after(500000009)))	Bfxik Bnduesmk Knduesmxk Bofxik Bzfmxik Bzufmxik Bzufmxik Bzfmxik
+witness	or_d(c:pk_h(B),or_i(after(500000009),nn:after(500000009)))	Bfxik Bnduesmk Knduesmxk Bofxik Bzfmxik Bzufmxik Bzufmxik Bzfmxik
+witness	sha256(3232323232323232323232323232323232323232323232323232323232323232)	Bondumk
+witness	hash256(3232323232323232323232323232323232323232323232323232323232323232)	Bondumk
+witness	and_v(or_c(n:hash160(2020202020202020202020202020202020202020),vn:older(9)),older(9))	Bofxhk Vofxhk Bondumxk Bondumk Vzfmxhk Bzufmxhk Bzfmxhk Bzfmxhk
+witness	n:and_v(or_c(n:hash160(2020202020202020202020202020202020202020),vn:older(9)),older(9))	Boufxhk Bofxhk Vofxhk Bondumxk Bondumk Vzfmxhk Bzufmxhk Bzfmxhk Bzfmxhk
+witness	s:1	- Bzufmxk
+witness	d:1	- Bzufmxk
+witness	j:1	- Bzufmxk
+witness	j:1	- Bzufmxk
+witness	s:1	- Bzufmxk
+witness	d:1	- Bzufmxk
+witness	j:pk_h(B)	- Knduesmxk
+witness	j:pk_k(A)	- Konduesmxk
+witness	s:pk_k(A)	- Konduesmxk
+witness	s:pk_k(A)	- Konduesmxk
+witness	ca:older(9)	- Wfmxhk Bzfmxhk
+witness	aa:after(9)	- Wfmxjk Bzfmxjk
+witness	dvc:pk_h(B)	- Vnfsmxk Bnduesmk Knduesmxk
+witness	dvc:pk_k(A)	- Vonfsmxk Bonduesmk Konduesmxk
+witness	ca:older(4194313)	- Wfmxgk Bzfmxgk
+witness	aa:older(4194313)	- Wfmxgk Bzfmxgk
+witness	or_d(multi(1,C,D),v:0)	- Bnduesmk Vzfsmxk Bzduesmxk
+witness	or_d(multi(1,C,D),a:older(9))	- Bnduesmk Wfmxhk Bzfmxhk
+witness	andor(pk_h(B),pk_k(A),pk_k(A))	- Knduesmxk Konduesmxk Konduesmxk
+witness	or_d(pk_h(B),n:hash160(2020202020202020202020202020202020202020))	- Knduesmxk Bondumxk Bondumk
+witness	or_b(pk_h(B),a:hash160(2020202020202020202020202020202020202020))	- Knduesmxk Wdumxk Bondumk
+witness	thresh(1,hash160(2020202020202020202020202020202020202020),j:multi(1,C,D))	- Bondumk Bndusmxk Bnduesmk
+leaf	0	Bzduesmxk
+leaf	1	Bzufmxk
+leaf	0	Bzduesmxk
+leaf	1	Bzufmxk
+leaf	older(9)	Bzfmxhk
+leaf	after(9)	Bzfmxjk
+leaf	older(9)	Bzfmxhk
+leaf	after(9)	Bzfmxjk
+leaf	older(4194313)	Bzfmxgk
+leaf	multi_a(1,C,D)	Bduesmk
+leaf	older(4194313)	Bzfmxgk
+leaf	multi_a(1,C,D)	Bduesmk
+leaf	after(500000009)	Bzfmxik
+leaf	after(500000009)	Bzfmxik
+leaf	and_b(n:0,adv:1)	Bdusmxk Bzduesmxk Bzduesmxk Wduemxk Bonduemxk Vzfmxk Bzufmxk
+leaf	and_v(v:1,jc:pk_k(A))	Bonusmxk Vzfmxk Bzufmxk Bondusmxk Bonduesmk Konduesmxk
+leaf	or_b(nndv:1,sc:pk_k(A))	Bduemxk Bonduemxk Bonduemxk Bonduemxk Vzfmxk Bzufmxk Wduesmk Bonduesmk Konduesmxk
+leaf	nj:and_v(v:0,dv:after(9))	Bonduesmxjk Bonduesmxjk Bonufsmxjk Vzfsmxk Bzduesmxk Bonduemxjk Vzfmxjk Bzfmxjk
+leaf	c:and_v(vdv:older(9),pk_k(A))	Bnusmhk Knusmxhk Vonfmxhk Bonduemxhk Vzfmxhk Bzfmxhk Konduesmxk
+leaf	and_b(1,andv:after(500000009))	Bumxik Bzufmxk Wduemxik Bonduemxik Bonduemxik Vzfmxik Bzfmxik
+leaf	jnc:and_v(vdv:older(9),pk_k(A))	Bndusmxhk Bnusmxhk Bnusmhk Knusmxhk Vonfmxhk Bonduemxhk Vzfmxhk Bzfmxhk Konduesmxk
+leaf	j:and_b(nndv:older(4194313),a:1)	Bndumxgk Bnumxgk Bonduemxgk Bonduemxgk Bonduemxgk Vzfmxgk Bzfmxgk Wufmxk Bzufmxk
+leaf	thresh(2,dv:after(9),sjc:pk_k(A))	Bdusjk Bonduemxjk Vzfmxjk Bzfmxjk Wdusmxk Bondusmxk Bonduesmk Konduesmxk
+leaf	and_b(or_d(c:pk_k(A),1),a:older(9))	Bufmxhk Boufmxk Bonduesmk Konduesmxk Bzufmxk Wfmxhk Bzfmxhk
+leaf	n:thresh(2,dv:after(9),sjc:pk_k(A))	Bdusxjk Bdusjk Bonduemxjk Vzfmxjk Bzfmxjk Wdusmxk Bondusmxk Bonduesmk Konduesmxk
+leaf	or_i(nc:pk_h(B),n:or_d(c:pk_k(A),1))	Bduemxk Bnduesmxk Bnduesmk Knduesmxk Boufmxk Boufmxk Bonduesmk Konduesmxk Bzufmxk
+leaf	n:thresh(2,n:0,sjdv:after(500000009))	Bdusxik Bdusik Bzduesmxk Bzduesmxk Wdumxik Bondumxik Bonduemxik Vzfmxik Bzfmxik
+leaf	n:thresh(2,n:0,sjdv:after(500000009))	Bdusxik Bdusik Bzduesmxk Bzduesmxk Wdumxik Bondumxik Bonduemxik Vzfmxik Bzfmxik
+leaf	or_i(or_i(after(500000009),after(9)),0)	Bdexijk Bofxijk Bzfmxik Bzfmxjk Bzduesmxk
+leaf	thresh(2,ndv:older(9),sdv:older(4194313))	Bdumgh Bonduemxhk Bonduemxhk Vzfmxhk Bzfmxhk Wduemxgk Bonduemxgk Vzfmxgk Bzfmxgk
+leaf	andor(jc:pk_h(B),jc:pk_k(A),after(500000009))	Bfxik Bndusmxk Bnduesmk Knduesmxk Bondusmxk Bonduesmk Konduesmxk Bzfmxik
+leaf	n:andor(jc:pk_h(B),jc:pk_k(A),after(500000009))	Bufxik Bfxik Bndusmxk Bnduesmk Knduesmxk Bondusmxk Bonduesmk Konduesmxk Bzfmxik
+leaf	hash160(2020202020202020202020202020202020202020)	Bondumk
+leaf	hash160(2020202020202020202020202020202020202020)	Bondumk
+leaf	ripemd160(2020202020202020202020202020202020202020)	Bondumk
+leaf	and_b(jjc:pk_h(B),s:or_i(after(500000009),after(9)))	Bnusxijk Bndusmxk Bndusmxk Bnduesmk Knduesmxk Wfxijk Bofxijk Bzfmxik Bzfmxjk
+leaf	and_b(dv:older(4194313),s:or_i(n:older(4194313),older(9)))	Bnuxgh Bonduemxgk Vzfmxgk Bzfmxgk Wfxghk Bofxghk Bzufmxgk Bzfmxgk Bzfmxhk
+leaf	andor(hash160(2020202020202020202020202020202020202020),1,n:after(9))	Boufxjk Bondumk Bzufmxk Bzufmxjk Bzfmxjk
+leaf	sha256(3232323232323232323232323232323232323232323232323232323232323232)	Bondumk
+leaf	and_v(or_i(v:hash160(2020202020202020202020202020202020202020),v:1),n:1)	Bufxk Vfxk Vonfmxk Bondumk Vzfmxk Bzufmxk Bzufmxk Bzufmxk
+leaf	hash256(3232323232323232323232323232323232323232323232323232323232323232)	Bondumk
+leaf	andor(hash160(2020202020202020202020202020202020202020),n:older(4194313),older(9))	Bofxghk Bondumk Bzufmxgk Bzfmxgk Bzfmxhk
+leaf	n:andor(hash160(2020202020202020202020202020202020202020),n:older(4194313),older(9))	Boufxghk Bofxghk Bondumk Bzufmxgk Bzfmxgk Bzfmxhk
+leaf	andor(n:or_i(or_i(after(500000009),after(9)),multi_a(1,C,D)),older(9),multi_a(1,C,D))	Bdexhijk Bduexijk Bdexijk Bofxijk Bzfmxik Bzfmxjk Bduesmk Bzfmxhk Bduesmk
+leaf	thresh(2,0,1,1)	- Bzduesmxk Bzufmxk Bzufmxk
+leaf	or_d(pk_k(A),0)	- Konduesmxk Bzduesmxk
+leaf	or_b(0,pk_h(B))	- Bzduesmxk Knduesmxk
+leaf	or_b(0,c:pk_h(B))	- Bzduesmxk Bnduesmk Knduesmxk
+leaf	or_d(n:older(4194313),1)	- Bzufmxgk Bzfmxgk Bzufmxk
+leaf	or_d(n:older(4194313),older(9))	- Bzufmxgk Bzfmxgk Bzfmxhk
+leaf	thresh(2,n:multi_a(1,C,D),pk_h(B))	- Bduesmxk Bduesmk Knduesmxk
