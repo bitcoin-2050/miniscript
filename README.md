@@ -1,5 +1,7 @@
 # bitcoin2050-miniscript
 
+[![tests](https://github.com/bitcoin-2050/miniscript/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/miniscript/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-miniscript)](https://crates.io/crates/bitcoin2050-miniscript) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-miniscript)](https://docs.rs/bitcoin2050-miniscript) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/bitcoin-2050/miniscript/blob/main/LICENSE)
+
 ![bitcoin2050-miniscript reads the conditions to spend a bitcoin, says if they are safe, writes the script, gives the addresses, and signs.](https://bitcoin2050.org/pictures/miniscript/cover.svg)
 
 A Bitcoin output can ask for more than one signature: two keys out of three, or one key now and another one in six months. You say who can spend, and when; this crate tells you if the conditions are safe, writes the script, gives the addresses of the wallet, and signs and finishes what spends the money.
